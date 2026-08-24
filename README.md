@@ -103,3 +103,7 @@ Customer_Behaviour_Analysis
 LinkedIn: *[Kartikey_Singh](https://www.linkedin.com/in/btwitskartiksinghdatanalyst/)*
 
 GitHub: *[Kartikey_Singh](https://github.com/T3MP35TT)*
+
+Portfolio : *[Kartikey_Singh](https://sites.google.com/view/kartikeysingh09/home)*
+
+Complete WriteUp: *[Kartikey_Singh](https://medium.com/@kartikey.singh09/what-i-learned-from-analyzing-customer-behaviour-with-pyspark-4374c71a2fc1?postPublishedType=initial)*
