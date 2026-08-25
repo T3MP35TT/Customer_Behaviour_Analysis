@@ -72,8 +72,8 @@ This repository contains:
 ```text
 Customer_Behaviour_Analysis
 │
-├── Customer_Behaviour_Analysis.ipynb
-├── Customer_Behaviour_Analysis_Report.pdf
+├──Amazon-Customer-Behavior-Analysis.zip
+├── Amazon-Customer-Behavior-Analysis.ipynb
 ├── Executive_Summary_Customer_Behaviour_Analysis.pdf
 └── README.md
 ```
