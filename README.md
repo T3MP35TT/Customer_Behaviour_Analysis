@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project analyzes customer behavior to identify purchasing patterns, customer segments, and key factors influencing customer engagement. The analysis provides actionable insights that support customer retention, targeted marketing, and business growth strategies.
+This project analyzes customer behavior to identify amazon customers purchasing patterns, customer segments, and key factors influencing customer engagement. The analysis provides actionable insights that support customer retention, targeted marketing, and business growth strategies.
 
 ---
 
@@ -70,7 +70,7 @@ This repository contains:
 ## Repository Structure
 
 ```text
-Customer_Behaviour_Analysis
+Amazon-Customer-Behavior-Analysis
 │
 ├──Amazon-Customer-Behavior-Analysis.zip
 ├── Amazon-Customer-Behavior-Analysis.ipynb
